@@ -1,9 +1,30 @@
+<div align="center">
+
+<img src="img/logo.svg" width="112" alt="Logo de Vidrio: una gota de vidrio líquido">
+
 # Vidrio
 
-Una pantalla de inicio para Android con vidrio líquido, como la del iPhone pero con su propio toque.
-Acá están solo las versiones para instalar (el código es privado).
+**Una pantalla de inicio para Android con vidrio líquido.**<br>
+Estilo iPhone, con su propio toque y mucho para ajustar.
 
-Necesitás Android 12 o más nuevo.
+Android 12 o más nuevo · Acá están las versiones para instalar (el código es privado).
+
+<img src="img/cartel-discos.jpg" width="240" alt="Vidrio sobre el fondo Discos">
+<img src="img/cartel-cristal.jpg" width="240" alt="Vidrio sobre el fondo Cristal">
+<img src="img/cartel-estrias.jpg" width="240" alt="Vidrio sobre el fondo Estrías">
+
+</div>
+
+## Qué tiene
+
+- **Vidrio líquido** en widgets, dock, menús y Biblioteca. Con Android 13 o más nuevo refracta lo que tiene detrás; con Android 12 queda desenfocado.
+- **Personalizar desde el inicio**: mantené apretado el fondo para cambiar colores, reloj y widgets viendo el resultado.
+- **Estudio de temas**: armá tus colores y compartilos con un QR o un archivo `.vidrio`.
+- **Escritorio al estilo iPhone**: páginas, carpetas, modo edición y pilas de widgets.
+- **Biblioteca de apps** de la A a la Z, con apps ocultas detrás de huella o PIN.
+- **Búsqueda** que tolera errores (`wsp`, `camra`): apps, contactos, ajustes y calculadora.
+- **Widgets propios**: música, batería, clima, calendario, recordatorios, pasos y Deportes.
+- **Íconos** tintados o transparentes, packs de Play Store y cambio de nombre e ícono por app.
 
 ## Instalarlo con actualizaciones automáticas (recomendado)
 
@@ -16,7 +37,7 @@ Vidrio se actualiza con **Obtainium**, una app gratuita que avisa cuando hay ver
 2. **Agregá Vidrio.** En Obtainium tocá **Agregar app**, pegá esta dirección y tocá **Agregar**:
 
    ```
-   https://github.com/nabue-ops/vidrio-descargas
+   https://github.com/nabue-69/vidrio-descargas
    ```
 
 3. Tocá **Instalar**. La primera vez, dejá que Obtainium instale apps.
@@ -28,23 +49,32 @@ En Xiaomi conviene darle a Obtainium "Inicio automático" (Ajustes › Apps › 
 
 ## Instalarlo a mano (sin actualizaciones automáticas)
 
-En [Versiones](https://github.com/nabue-ops/vidrio-descargas/releases) bajá el `vidrio-….apk` más nuevo y abrilo.
+En [Versiones](https://github.com/nabue-69/vidrio-descargas/releases) bajá el `vidrio-….apk` más nuevo y abrilo.
 Para actualizar, hacé lo mismo con la versión nueva: se instala encima.
+
+## Internet y privacidad
+
+Vidrio usa internet solo para mostrarte cosas:
+
+- **Deportes**: resultados de ESPN.
+- **Clima**: el pronóstico de Open-Meteo.
+- **Letra de las canciones**: se busca en LRCLIB con el nombre del tema que suena.
 
 ## Los permisos
 
-Vidrio **no tiene acceso a internet**: no puede mandar nada afuera del teléfono.
-Todos los permisos son opcionales; sin ellos solo se apaga lo que los usa.
+Todos son opcionales; sin ellos solo se apaga lo que los usa.
 
 | Permiso | Para qué |
 |---|---|
-| Acceso a notificaciones | Los numeritos en los íconos, el panel de avisos y los widgets de otras apps |
+| Acceso a notificaciones | Los numeritos en los íconos, el panel de avisos y la música que suena |
 | Acceso al uso | Apps sugeridas y tiempo de pantalla |
 | Calendario | El widget de calendario |
-| Actividad física | El widget de pasos |
+| Actividad física y Salud | Los widgets de pasos, sueño y ritmo cardíaco |
+| Bluetooth | Cambiar de modo según lo que esté conectado |
 | Micrófono | El asistente de voz |
 | Contactos | Llamar o escribir desde la búsqueda |
 | Fotos | Elegir fondos y fotos para widgets |
+| Accesibilidad | Apagar la pantalla con doble toque |
 
 ## Volver al inicio de antes
 
