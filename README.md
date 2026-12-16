@@ -15,6 +15,16 @@ Android 12 o más nuevo · Acá están las versiones para instalar (el código e
 
 </div>
 
+## En movimiento
+
+Inicio, menú, búsqueda y Biblioteca de apps.
+
+<p align="center">
+  <img src="img/vidrio-discos.gif" width="220" alt="Vidrio en movimiento sobre el fondo Discos">
+  <img src="img/vidrio-cristal.gif" width="220" alt="Vidrio en movimiento sobre el fondo Cristal">
+  <img src="img/vidrio-estrias.gif" width="220" alt="Vidrio en movimiento sobre el fondo Estrías">
+</p>
+
 ## Qué tiene
 
 - **Vidrio líquido** en widgets, dock, menús y Biblioteca. Con Android 13 o más nuevo refracta lo que tiene detrás; con Android 12 queda desenfocado.
